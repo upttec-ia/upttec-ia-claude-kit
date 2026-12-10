@@ -1,0 +1,16 @@
+.github/workflows/test.yml
+.gitignore
+CHANGELOG.md
+LICENSE
+MANIFIESTO.txt
+README.md
+bin/configurar_hook.py
+bin/delegar.py
+docs/licencia-mit.png
+hooks/protocolo_pm.py
+install.sh
+motores.example.json
+tests/test_delegar.py
+tests/test_hook.py
+tests/test_install.sh
+uninstall.sh

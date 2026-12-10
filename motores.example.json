@@ -1,0 +1,8 @@
+{
+  "codex": ["codex", "exec", "--full-auto", "{prompt}"],
+  "gemini": ["gemini", "-p", "{prompt}", "--yolo"],
+  "default": "codex",
+  "respaldo": "gemini",
+  "timeout": 1800,
+  "timeouts": {"codex": 1800, "gemini": 1800}
+}
